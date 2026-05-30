@@ -3,6 +3,14 @@
 All notable changes to this project are documented here.
 Format based on Keep a Changelog; this project follows Semantic Versioning.
 
+## [0.2.2] — 2026-05-30
+
+### Added
+- Always-on steering `studio-precedence.md`: inside a project that installed the
+  studio config, the studio's steering/rules/agents/skills take precedence over
+  global/user-level steering, which mostly does not apply there. User approval,
+  safety guardrails, and anti-fabrication/licensing rules are always kept.
+
 ## [0.2.1] — 2026-05-30
 
 ### Fixed

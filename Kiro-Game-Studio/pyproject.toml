@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kiro-game-studio"
-version = "0.2.1"
+version = "0.2.2"
 description = "Scaffold a game-development studio config (agents, rules, hooks) into a Kiro project."
 readme = "docs/README.md"
 requires-python = ">=3.9"
