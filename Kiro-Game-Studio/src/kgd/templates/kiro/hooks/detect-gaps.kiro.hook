@@ -1,0 +1,12 @@
+{
+  "name": "Studio: Detect Project Gaps",
+  "version": "1.0.0",
+  "description": "Check whether code or prototypes exist without design docs, and surface missing studio structure.",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Act as the producer. Check the project for structural gaps: is there code in src/ or prototypes/ but no matching design docs in design/gdd/? Is design/, docs/architecture/, or production/session-state/ missing? If the project looks empty, suggest starting with #creative-director to define pillars. Report gaps as a short list with a recommended next step for each. Do not create or modify any files."
+  }
+}

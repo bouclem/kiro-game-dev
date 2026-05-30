@@ -1,0 +1,12 @@
+{
+  "name": "Studio: Session Orientation",
+  "version": "1.0.0",
+  "description": "Show current branch and recent commits for orientation. Run at the start of a work session.",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "git rev-parse --abbrev-ref HEAD && git log --oneline -5"
+  }
+}

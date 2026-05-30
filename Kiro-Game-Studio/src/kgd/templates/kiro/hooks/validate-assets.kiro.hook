@@ -1,0 +1,13 @@
+{
+  "name": "Studio: Validate Asset Files",
+  "version": "1.0.0",
+  "description": "After an asset or data file is saved, check naming conventions and JSON validity.",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["assets/**/*.json", "assets/data/**", "assets/**/*.png", "assets/**/*.wav", "assets/**/*.ogg"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "An asset or data file under assets/ was just saved. Check it against the studio's data-file and asset-naming rules: valid JSON structure if it is a data file, consistent naming convention, and no secrets or credentials embedded. Report problems as a short list. Do not modify the file without approval."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Studio: Validate Before Commit",
+  "version": "1.0.0",
+  "description": "Before a shell command runs, if it is a git commit, check staged changes for hardcoded gameplay values and missing design-doc references.",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": ["shell"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "If the shell command about to run is NOT a `git commit`, respond with exactly 'OK' and nothing else. If it IS a git commit, review the staged diff (git diff --cached) for: hardcoded gameplay magic numbers in src/gameplay, user-facing string literals that should be localized, and a missing design-doc or task reference in the commit message. Report any issues as a short list so the user can decide whether to proceed. Do not block or modify anything."
+  }
+}

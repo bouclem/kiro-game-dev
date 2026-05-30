@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kiro-game-studio"
+version = "0.2.1"
+description = "Scaffold a game-development studio config (agents, rules, hooks) into a Kiro project."
+readme = "docs/README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["kiro", "game-development", "scaffold", "cli", "agents"]
+
+# Zero runtime dependencies — pure standard library.
+# Keeps `uvx` invocation instant and removes any supply-chain surface.
+dependencies = []
+
+[project.scripts]
+kgd = "kgd.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kgd"]
+
+# Bundle the template payload (markdown + hook JSON) inside the wheel.
+[tool.hatch.build.targets.wheel.force-include]
+"src/kgd/templates" = "kgd/templates"
